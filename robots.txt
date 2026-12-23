@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khanahsam818-pixel.github.io/ahsam-downloader/sitemap.xml
